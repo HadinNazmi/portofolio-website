@@ -98,7 +98,7 @@ function Hero() {
       <div className="relative z-10 max-w-4xl mx-auto px-6 text-center pb-16">
         <h1
           style={{ color: '#FFFFFF' }}
-          className="text-4xl sm:text-6xl md:text-7xl font-extrabold uppercase tracking-tight mb-4 font-heading !text-white drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)]"
+          className="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight mb-4 font-heading !text-white drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)]"
         >
           Hi! I'm Hadin Nazmi.
         </h1>
